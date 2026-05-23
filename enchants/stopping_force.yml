@@ -101,8 +101,8 @@ Probability:
     Capacity: 100.0
     Action: ADD
 Knockback:
-  # Sets the knockback multiplier when taking damage.
-  # Lower value = less knockback.
+  # 設定受到傷害時的擊退倍率。
+  # 數值越低，擊退越小。
   Reduction:
     Base: 0.3
     Per_Level: 0.2

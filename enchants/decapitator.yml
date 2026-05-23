@@ -101,18 +101,18 @@ Probability:
     Capacity: 100.0
     Action: ADD
 Decapitator:
-  # Sets whether or not MythicMobs should be ignored.
+  # 設定是否忽略 MythicMobs。
   Ignore_Mythic_Mobs: true
-  # List of entities, that won't drop heads.
+  # 不會掉落頭顱的實體清單。
   Ignored_Entity_Types:
   - minecraft:wither
   - minecraft:wither_skeleton
   - minecraft:ender_dragon
   Head_Item:
-    # Head item display name. Use '%type%' for entity name.
+    # 頭顱物品顯示名稱。使用 '%type%' 表示實體名稱。
     Name: <yellow>%type%'s Head</yellow>
-    # Head texture values for each entity type.
-    # You can take some from http://minecraft-heads.com
+    # 每個實體類型的頭顱材質值。
+    # 可從 http://minecraft-heads.com 取得一些材質值。
     # https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html
     Textures:
       minecraft:squid: d8705624daa2956aa45956c81bab5f4fdb2c74a596051e24192039aea3a8b8

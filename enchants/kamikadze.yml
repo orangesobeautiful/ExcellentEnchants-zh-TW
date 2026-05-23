@@ -101,9 +101,9 @@ Probability:
     Capacity: 100.0
     Action: ADD
 Kamikadze:
-  # Sets whether or not enchantment will trigger on resurrect (when a totem is used).
+  # 設定此附魔是否會在復活時觸發（使用不死圖騰時）。
   Apply_On_Resurrect: true
-  # Explosion power.
+  # 爆炸威力。
   Explosion_Power:
     Base: 1.0
     Per_Level: 1.0

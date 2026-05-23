@@ -95,8 +95,8 @@ Settings:
     # 啟用附魔視覺效果（主要是粒子）。
     Enabled: true
 RiverMaster:
-  # Multiplies the casted fish hook's velocity by specified value.
-  # This does not bypasses the hook distance limits.
+  # 將拋出魚鉤的速度乘以指定數值。
+  # 這不會繞過魚鉤距離限制。
   Distance_Modifier:
     Base: 1.0
     Per_Level: 0.25

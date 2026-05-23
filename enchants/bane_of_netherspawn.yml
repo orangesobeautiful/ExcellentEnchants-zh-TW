@@ -96,9 +96,9 @@ Settings:
     Enabled: true
 BaneOfNetherspawn:
   Damage:
-    # When 'true' multiplies the damage. When 'false' sums plain values.
+    # 設為 'true' 時會乘算傷害；設為 'false' 時會加總固定數值。
     Multiplier: false
-    # Amount of additional damage.
+    # 額外傷害數值。
     Amount:
       Base: 0.75
       Per_Level: 0.25

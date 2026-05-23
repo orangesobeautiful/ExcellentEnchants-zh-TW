@@ -95,9 +95,9 @@ Settings:
     # 啟用附魔視覺效果（主要是粒子）。
     Enabled: true
 SilkChest:
-  # Chest item display name.
-  # Use '%amount%' for items amount.
+  # 儲物箱物品顯示名稱。
+  # 使用 '%amount%' 表示物品數量。
   Name: '%name% (%amount% items)'
-  # Chest item lore.
-  # Use '%amount%' for items amount.
+  # 儲物箱物品描述。
+  # 使用 '%amount%' 表示物品數量。
   Lore: []

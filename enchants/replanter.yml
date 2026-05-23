@@ -101,7 +101,7 @@ Probability:
     Capacity: 100.0
     Action: ADD
 Replanter:
-  # When 'true', player will be able to replant crops when right-clicking farmland blocks.
+  # 設為 'true' 時，玩家可右鍵點擊耕地來補種作物。
   On_Right_Click: true
-  # When 'true', crops will be automatically replanted when player break plants with enchanted tool in hand.
+  # 設為 'true' 時，玩家手持附魔工具破壞作物後會自動補種。
   On_Plant_Break: true

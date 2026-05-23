@@ -101,11 +101,11 @@ Probability:
     Capacity: 100.0
     Action: ADD
 Vampire:
-  # Amount of health to be restored for attacker.
+  # 攻擊者會恢復的生命值。
   Amount:
     Base: 0.25
     Per_Level: 0.25
     Capacity: 10.0
     Action: ADD
-  # When 'true', the option above will work as a multiplier of the inflicted damage.
+  # 設為 'true' 時，上方選項會作為造成傷害的倍率。
   Multiplier: false

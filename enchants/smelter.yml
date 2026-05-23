@@ -104,10 +104,10 @@ Probability:
     Capacity: 100.0
     Action: ADD
 Smelter:
-  # Sets whether or not enchantment will have no effect when crouching.
+  # 設定蹲下時此附魔是否不會生效。
   Disable_On_Crouch: true
-  # Sound to play on smelting.
+  # 熔煉時播放的音效。
   Sound: minecraft:block.lava.extinguish;0.8;1.0
-  # List of blocks / items that are immune to the Smelter effect.
+  # 不受熔煉者效果影響的方塊 / 物品清單。
   Exempted_Blocks:
   - minecraft:cobblestone

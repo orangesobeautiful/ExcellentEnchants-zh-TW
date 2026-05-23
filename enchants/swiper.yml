@@ -101,7 +101,7 @@ Probability:
     Capacity: 100.0
     Action: ADD
 Swiper:
-  # Amount of XP to be stolen on hit.
+  # 擊中時竊取的經驗值數量。
   XP_Amount:
     Base: 0.0
     Per_Level: 1.0

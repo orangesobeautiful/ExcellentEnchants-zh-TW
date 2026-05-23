@@ -97,15 +97,15 @@ Settings:
     # 啟用附魔視覺效果（主要是粒子）。
     Enabled: true
 Veinminer:
-  # Sets whether or not enchantment will have no effect when crouching.
+  # 設定蹲下時此附魔是否不會生效。
   Disable_On_Crouch: true
-  # Max. possible amount of blocks to be mined at the same time.
+  # 可同時採掘的最大方塊數。
   Block_Limit:
     Base: 4.0
     Per_Level: 1.0
     Capacity: 16.0
     Action: ADD
-  # List of blocks affected by this enchantment.
+  # 會受此附魔影響的方塊清單。
   Block_List:
   - COPPER_ORE
   - GOLD_ORE

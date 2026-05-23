@@ -95,15 +95,15 @@ Settings:
     # 啟用附魔視覺效果（主要是粒子）。
     Enabled: true
   Damage:
-    # Damage will be increased for every X entity's health points missing. Where X is this value.
-    # By default increases damage by 5% for every 0.5 HP missing.
+    # 每缺少 X 點實體生命值時提高傷害，其中 X 為此數值。
+    # 預設每缺少 0.5 生命值會提高 5% 傷害。
     Step:
       Base: 0.5
       Per_Level: 0.0
       Capacity: -1.0
       Action: ADD
 Temper:
-  # Extra damage (in %)
+  # 額外傷害（百分比）。
   Damage_Amount:
     Base: 0.0
     Per_Level: 5.0

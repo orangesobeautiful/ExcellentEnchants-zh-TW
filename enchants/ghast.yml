@@ -106,9 +106,9 @@ Probability:
     Capacity: 100.0
     Action: ADD
 Fireball:
-  # Controls whether fireball explosion sets nearby blocks on fire.
+  # 控制火球爆炸是否會點燃附近方塊。
   Fire_Spread: true
-  # Fireball explosion power.
+  # 火球爆炸威力。
   Yield:
     Base: 2.0
     Per_Level: 0.0

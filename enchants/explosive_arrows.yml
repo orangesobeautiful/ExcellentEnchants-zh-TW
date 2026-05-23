@@ -108,13 +108,13 @@ ArrowEffects:
   Trail:
     Name: SMOKE
 Explosion:
-  # Controls whether explosion set nearby blocks on fire.
+  # 控制爆炸是否會點燃附近方塊。
   Fire_Spread: true
-  # Controls whether explosion can destroy ground items.
+  # 控制爆炸是否能摧毀地上的物品。
   Damage_Items: false
-  # Controls whether explosion can break blocks.
+  # 控制爆炸是否能破壞方塊。
   Damage_Blocks: false
-  # Explosion power.
+  # 爆炸威力。
   Power:
     Base: 1.0
     Per_Level: 1.0

@@ -98,20 +98,20 @@ Settings:
     # 啟用附魔視覺效果（主要是粒子）。
     Enabled: true
 Charges:
-  # Maximum amount of charges for the enchantment.
+  # 此附魔的最大充能數量。
   Max_Amount:
     Base: 50.0
     Per_Level: 0.0
     Capacity: -1.0
     Action: ADD
-  # Controls how many charges consumed when enchantment is triggered.
+  # 控制附魔觸發時會消耗多少充能。
   Consume_Amount: 1
-  # Controls how many charges added per fuel item.
+  # 控制每個燃料物品可加入多少充能。
   Recharge_Amount: 1
   CustomFuel:
-    # Controls if custom fuel item should be used for this enchantment.
+    # 控制此附魔是否使用自訂燃料物品。
     Enabled: true
-    # Custom fuel item.
+    # 自訂燃料物品。
     # https://nightexpressdev.com/nightcore/configuration/item-formation/
     Item:
       Material: minecraft:torch

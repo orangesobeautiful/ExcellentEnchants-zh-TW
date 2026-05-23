@@ -101,7 +101,7 @@ Probability:
     Capacity: 100.0
     Action: ADD
 Sniper:
-  # Projectile's speed modifier.
+  # 投射物速度倍率。
   Speed_Modifier:
     Base: 1.0
     Per_Level: 0.2

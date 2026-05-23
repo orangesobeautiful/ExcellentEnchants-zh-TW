@@ -110,7 +110,7 @@ ArrowEffects:
     Color: 255,0,0
     Size: 1.0
 Vampire:
-  # Amount of hearts to be restore.
+  # 要恢復的愛心數。
   Heal_Amount:
     Base: 1.0
     Per_Level: 0.5

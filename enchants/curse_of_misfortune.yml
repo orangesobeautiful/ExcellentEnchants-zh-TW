@@ -103,5 +103,5 @@ Probability:
     Capacity: 100.0
     Action: ADD
 CurseOfMisfortune:
-  # Controls whether XP should drop.
+  # 控制是否掉落經驗值。
   Drop_XP: false

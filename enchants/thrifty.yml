@@ -101,15 +101,15 @@ Probability:
     Capacity: 100.0
     Action: ADD
 Thrifty:
-  # List of mobs exempted from this enchantment.
+  # 排除、不受此附魔影響的生物清單。
   Ignored_Mobs:
   - WITHER
   - ENDER_DRAGON
-  # List of mobs exempted from this enchantment when spawned by specified reasons.
+  # 依指定生成原因排除、不受此附魔影響的生物清單。
   # https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html
   Ignored_Spawn_Reasons:
   - DISPENSE_EGG
   - SPAWNER_EGG
   - SPAWNER
-  # Sets whether or not MythicMobs should be exempted from this enchantment.
+  # 設定 MythicMobs 是否應排除此附魔影響。
   Ignored_MythicMobs: true

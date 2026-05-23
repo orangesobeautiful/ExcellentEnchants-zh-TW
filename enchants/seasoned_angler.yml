@@ -95,7 +95,7 @@ Settings:
     # 啟用附魔視覺效果（主要是粒子）。
     Enabled: true
 SeasonedAngler:
-  # Amount (in percent) of additional XP from fishing.
+  # 釣魚額外經驗值的數量（百分比）。
   XP_Modifier:
     Base: 0.0
     Per_Level: 50.0

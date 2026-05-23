@@ -101,23 +101,23 @@ Probability:
     Capacity: 100.0
     Action: ADD
 Period:
-  # Only triggers if the age (seconds lived) of the entity is divisible by the given number.
-  # Should be greater than and divisible by the global 'Tick_Interval' in the main plugin config.
+  # 只有當實體存活時間（秒）可被指定數值整除時才會觸發。
+  # 應大於並可被主要外掛設定中的全域 'Tick_Interval' 整除。
   Interval: 15
 Regrowth:
-  # Min. health required for the regrowth effect.
+  # 觸發再生效果所需的最低生命值。
   Min_Health:
     Base: 0.5
     Per_Level: 0.0
     Capacity: -1.0
     Action: ADD
-  # Max. health where the regrowth stops.
+  # 再生效果停止的最高生命值。
   Max_Health:
     Base: 20.0
     Per_Level: 0.0
     Capacity: -1.0
     Action: ADD
-  # Amount of hearts to be restored.
+  # 要恢復的愛心數。
   Heal_Amount:
     Base: 0.1
     Per_Level: 0.1

@@ -102,7 +102,7 @@ Probability:
     Capacity: 100.0
     Action: ADD
 CurseOfBreaking:
-  # Amount of durability points to be taken from the item.
+  # 要從物品扣除的耐久度點數。
   Amount:
     Base: 0.0
     Per_Level: 1.0

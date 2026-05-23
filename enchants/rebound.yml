@@ -96,15 +96,15 @@ Settings:
     # 啟用附魔視覺效果（主要是粒子）。
     Enabled: true
 Rebound:
-  # Sets bounce power modifier based on fall distance.
-  # Greater value = greater rebound.
+  # 根據掉落距離設定彈跳力倍率。
+  # 數值越高，反彈越強。
   Modifier:
     Base: 0.2
     Per_Level: 0.1
     Capacity: 0.5
     Action: ADD
-  # Sets maximal bounce power modifier value.
-  # Greater value = greater rebound.
+  # 設定最大彈跳力倍率。
+  # 數值越高，反彈越強。
   Capacity:
     Base: 0.75
     Per_Level: 0.15

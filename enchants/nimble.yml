@@ -101,5 +101,5 @@ Probability:
     Capacity: 100.0
     Action: ADD
 Nimble:
-  # Sets whether or not to ignore drops from players.
+  # 設定是否忽略玩家掉落物。
   Ignore_Players: false

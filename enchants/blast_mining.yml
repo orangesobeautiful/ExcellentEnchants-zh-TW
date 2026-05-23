@@ -101,13 +101,13 @@ Probability:
     Capacity: 100.0
     Action: ADD
 BlastMining:
-  # Explosion power. The more power = the more blocks (area) to explode.
+  # 爆炸威力。威力越高，爆炸的方塊數量（範圍）越大。
   Explosion_Power:
     Base: 3.0
     Per_Level: 0.75
     Capacity: 8.0
     Action: ADD
-  # Minimal block strength value for the enchantment to have effect.
-  # Block strength value is how long it takes to break the block by a hand.
-  # For example, a Stone has 3.0 strength.
+  # 此附魔生效所需的最低方塊硬度值。
+  # 方塊硬度值代表徒手破壞該方塊所需的時間。
+  # 例如，石頭的硬度為 3.0。
   Min_Block_Strength: 1.3

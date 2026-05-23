@@ -101,11 +101,11 @@ Probability:
     Capacity: 100.0
     Action: ADD
 FireShield:
-  # Sets the fire duration (in seconds).
+  # 設定著火持續時間（秒）。
   Duration:
     Base: 4.0
     Per_Level: 1.0
     Capacity: 10.0
     Action: ADD
-  # Controls whether Fire Resistance effect should be added to the enchantment's wearer.
+  # 控制是否要為附魔穿戴者加入抗火效果。
   AddResistance: true

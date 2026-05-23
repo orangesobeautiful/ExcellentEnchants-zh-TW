@@ -101,6 +101,6 @@ Probability:
     Capacity: 100.0
     Action: ADD
 SilkSpawner:
-  # Spawner item display name.
-  # Use '%type%' for the mob name.
+  # 生怪磚物品顯示名稱。
+  # 使用 '%type%' 表示生物名稱。
   Name: <green><lang:"block.minecraft.spawner"> <gray>(<white>%type%</white>)</gray></green>

@@ -101,7 +101,7 @@ Probability:
     Capacity: 100.0
     Action: ADD
 LuckyMiner:
-  # XP Modifier. Amount of dropped XP will be multiplied on this value.
+  # 經驗值倍率。掉落的經驗值數量會乘以此數值。
   XP_Modifier:
     Base: 1.0
     Per_Level: 0.5

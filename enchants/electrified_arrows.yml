@@ -108,7 +108,7 @@ ArrowEffects:
   Trail:
     Name: ELECTRIC_SPARK
 Electrified:
-  # Sets additional damage caused by enchantment's effect.
+  # 設定附魔效果造成的額外傷害。
   DamageAmount:
     Base: 1.25
     Per_Level: 0.25

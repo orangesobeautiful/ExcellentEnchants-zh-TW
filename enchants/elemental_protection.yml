@@ -95,13 +95,13 @@ Settings:
     # 啟用附魔視覺效果（主要是粒子）。
     Enabled: true
 Protection:
-  # Protection amount given by enchantment.
+  # 附魔提供的保護數值。
   Amount:
     Base: 0.0
     Per_Level: 5.0
     Capacity: 25.0
     Action: ADD
-  # Max. possible protection value from all armor pieces.
+  # 所有盔甲部位合計的最大保護數值。
   Capacity: 80.0
-  # Controls if protection amount is in percent.
+  # 控制保護數值是否以百分比計算。
   Multiplier: true

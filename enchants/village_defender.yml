@@ -95,11 +95,11 @@ Settings:
     # 啟用附魔視覺效果（主要是粒子）。
     Enabled: true
 VillageDefender:
-  # Amount of additional damage.
+  # 額外傷害數值。
   Damage:
     Base: 0.5
     Per_Level: 0.5
     Capacity: 1000.0
     Action: ADD
-  # When 'true' the 'Damage.Formula' will work as a multiplier to the original damage.
+  # 設為 'true' 時，'Damage.Formula' 會作為原始傷害的倍率。
   Multiplier: false

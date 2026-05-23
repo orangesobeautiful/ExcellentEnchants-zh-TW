@@ -99,7 +99,7 @@ ArrowEffects:
   Trail:
     Name: FLAME
 Infernus:
-  # Sets for how long (in ticks) entity will be ignited on hit. 20 ticks = 1 second.
+  # 設定擊中時實體會被點燃多久（tick）。20 tick = 1 秒。
   Fire_Ticks:
     Base: 60.0
     Per_Level: 20.0

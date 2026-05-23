@@ -108,13 +108,13 @@ ArrowEffects:
   Trail:
     Name: DRAGON_BREATH
 Dragonfire:
-  # Dragonfire cloud effect duration (in ticks). 20 ticks = 1 second.
+  # 龍焰雲效果持續時間（tick）。20 tick = 1 秒。
   Duration:
     Base: 40.0
     Per_Level: 20.0
     Capacity: 1200.0
     Action: ADD
-  # Dragonfire cloud effect radius.
+  # 龍焰雲效果半徑。
   Radius:
     Base: 0.0
     Per_Level: 1.0

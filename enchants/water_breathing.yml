@@ -95,8 +95,8 @@ Settings:
     # 啟用附魔視覺效果（主要是粒子）。
     Enabled: true
 Period:
-  # Only triggers if the age (seconds lived) of the entity is divisible by the given number.
-  # Should be greater than and divisible by the global 'Tick_Interval' in the main plugin config.
+  # 只有當實體存活時間（秒）可被指定數值整除時才會觸發。
+  # 應大於並可被主要外掛設定中的全域 'Tick_Interval' 整除。
   Interval: 5
 PotionEffect:
   # 效果持續時間（秒）。

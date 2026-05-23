@@ -101,15 +101,15 @@ Probability:
     Capacity: 100.0
     Action: ADD
 Cutter:
-  # Amount (in percent) of how much item durability will be reduced.
+  # 物品耐久度會降低的數量（百分比）。
   Durability_Reduction:
     Base: 0.0
     Per_Level: 0.01
     Capacity: 1.0
     Action: ADD
-  # Sets whether or not this enchantment will have effect on players.
+  # 設定此附魔是否會對玩家生效。
   Allow_Players: true
-  # Sets whether or not this enchantment will have effect on mobs.
+  # 設定此附魔是否會對生物生效。
   Allow_Mobs: true
-  # Whether enchantment has effect on mobs from the MythicMobs plugin.
+  # 此附魔是否會對 MythicMobs 外掛的生物生效。
   Ignore-MythicMobs: false

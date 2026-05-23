@@ -101,7 +101,7 @@ Probability:
     Capacity: 100.0
     Action: ADD
 Restore:
-  # Amount of durability (in percent of item max) to be restored.
+  # 要恢復的耐久度數量（物品最大耐久度的百分比）。
   Amount:
     Base: 15.0
     Per_Level: 5.0

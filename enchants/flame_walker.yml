@@ -96,13 +96,13 @@ Settings:
     # 啟用附魔視覺效果（主要是粒子）。
     Enabled: true
 FlameWalker:
-  # Square radius around the block to transform into magma block.
+  # 要轉換為岩漿塊的方塊周圍方形半徑。
   Radius:
     Base: 1.0
     Per_Level: 1.0
     Capacity: 16.0
     Action: ADD
-  # Sets life time for magma blocks before turning back into lava.
+  # 設定岩漿塊變回熔岩前的存續時間。
   Block_Decay:
     Base: 8.0
     Per_Level: 1.0

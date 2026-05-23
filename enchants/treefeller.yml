@@ -95,9 +95,9 @@ Settings:
     # 啟用附魔視覺效果（主要是粒子）。
     Enabled: true
 Treefeller:
-  # Controls whether enchantment effect can be bypassed by crouching.
+  # 控制蹲下時是否可略過附魔效果。
   Disable_On_Crouch: true
-  # Max. blocks to lookup for tree logs (including leaves).
+  # 尋找樹木原木的最大方塊數（包含樹葉）。
   Block_Limit:
     Base: 16.0
     Per_Level: 8.0

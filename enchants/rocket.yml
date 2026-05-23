@@ -101,7 +101,7 @@ Probability:
     Capacity: 100.0
     Action: ADD
 Rocket:
-  # Firework power. The more power = the higher fly distance.
+  # 煙火威力。威力越高，飛行距離越遠。
   Firework_Power:
     Base: 1.0
     Per_Level: 0.25

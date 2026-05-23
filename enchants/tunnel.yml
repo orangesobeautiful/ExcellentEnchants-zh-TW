@@ -96,5 +96,5 @@ Settings:
     # 啟用附魔視覺效果（主要是粒子）。
     Enabled: true
 Tunnel:
-  # Sets whether or not enchantment will have no effect when crouching.
+  # 設定蹲下時此附魔是否不會生效。
   Disable_On_Crouch: true

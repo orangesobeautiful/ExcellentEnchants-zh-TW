@@ -101,9 +101,9 @@ Probability:
     Capacity: 100.0
     Action: ADD
 Thunder:
-  # Sets whether or not enchantment will have effect only during thunderstorm in the world.
+  # 設定此附魔是否只在世界雷雨時生效。
   During_Thunderstorm_Only: false
-  # Sets additional damage caused by enchantment's effect.
+  # 設定附魔效果造成的額外傷害。
   Damage_Modifier:
     Base: 1.25
     Per_Level: 0.25
