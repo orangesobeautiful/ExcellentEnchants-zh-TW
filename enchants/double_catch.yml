@@ -3,11 +3,11 @@ Definition:
   # https://docs.advntr.dev/minimessage/format.html#standard-tags
   # [*] Only one color and decorations are allowed.
   # [*] Reboot required when changed.
-  DisplayName: <c:#279CF5>Double Catch</c>
+  DisplayName: <c:#279CF5>雙倍漁獲</c>
   # Enchantment description.
   # [*] Reboot required when changed.
   Description:
-  - <gray>Increases amount of caught item by x2 with %enchantment_trigger_chance%% chance.</gray>
+  - <gray>有 %enchantment_trigger_chance%% 機率使釣獲物數量變為 2 倍。</gray>
   # Weight affects the chance of getting an enchantment from enchanting or loots.
   # Value between 1 and 1024 (inclusive).
   # [*] Reboot required when changed.
