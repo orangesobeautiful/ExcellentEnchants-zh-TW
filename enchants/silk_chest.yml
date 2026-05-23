@@ -3,11 +3,11 @@ Definition:
   # https://docs.advntr.dev/minimessage/format.html#standard-tags
   # [*] Only one color and decorations are allowed.
   # [*] Reboot required when changed.
-  DisplayName: <c:#279CF5>Silk Chest</c>
+  DisplayName: <c:#279CF5>絲綢儲物箱</c>
   # Enchantment description.
   # [*] Reboot required when changed.
   Description:
-  - <gray>Drop chests and saves all its content.</gray>
+  - <gray>掉落儲物箱並保留其中所有內容物。</gray>
   # Weight affects the chance of getting an enchantment from enchanting or loots.
   # Value between 1 and 1024 (inclusive).
   # [*] Reboot required when changed.
