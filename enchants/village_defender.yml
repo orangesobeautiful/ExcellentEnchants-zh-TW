@@ -3,11 +3,11 @@ Definition:
   # https://docs.advntr.dev/minimessage/format.html#standard-tags
   # [*] Only one color and decorations are allowed.
   # [*] Reboot required when changed.
-  DisplayName: <c:#279CF5>Village Defender</c>
+  DisplayName: <c:#279CF5>村莊守衛</c>
   # Enchantment description.
   # [*] Reboot required when changed.
   Description:
-  - <gray>Inflicts %amount%❤ more damage to all pillagers.</gray>
+  - <gray>對所有掠奪者造成 %amount%❤ 額外傷害。</gray>
   # Weight affects the chance of getting an enchantment from enchanting or loots.
   # Value between 1 and 1024 (inclusive).
   # [*] Reboot required when changed.
