@@ -1,6 +1,6 @@
 Categories:
   helmet:
-    Name: Helmet
+    Name: 頭盔
     Slots:
     - HEAD
     Items:
@@ -13,7 +13,7 @@ Categories:
     - iron_helmet
     - turtle_helmet
   chestplate:
-    Name: Chestplate
+    Name: 胸甲
     Slots:
     - CHEST
     Items:
@@ -25,7 +25,7 @@ Categories:
     - chainmail_chestplate
     - golden_chestplate
   leggings:
-    Name: Leggings
+    Name: 護腿
     Slots:
     - LEGS
     Items:
@@ -37,7 +37,7 @@ Categories:
     - iron_leggings
     - netherite_leggings
   boots:
-    Name: Boots
+    Name: 靴子
     Slots:
     - FEET
     Items:
@@ -49,13 +49,13 @@ Categories:
     - chainmail_boots
     - diamond_boots
   elytra:
-    Name: Elytra
+    Name: 鞘翅
     Slots:
     - CHEST
     Items:
     - elytra
   sword:
-    Name: Sword
+    Name: 劍
     Slots:
     - HAND
     Items:
@@ -67,7 +67,7 @@ Categories:
     - stone_sword
     - diamond_sword
   axe:
-    Name: Axe
+    Name: 斧
     Slots:
     - HAND
     Items:
@@ -79,7 +79,7 @@ Categories:
     - netherite_axe
     - stone_axe
   hoe:
-    Name: Hoe
+    Name: 鋤
     Slots:
     - HAND
     Items:
@@ -91,7 +91,7 @@ Categories:
     - netherite_hoe
     - stone_hoe
   pickaxe:
-    Name: Pickaxe
+    Name: 鎬
     Slots:
     - HAND
     Items:
@@ -103,7 +103,7 @@ Categories:
     - netherite_pickaxe
     - copper_pickaxe
   shovel:
-    Name: Shovel
+    Name: 鏟
     Slots:
     - HAND
     Items:
@@ -115,41 +115,41 @@ Categories:
     - diamond_shovel
     - golden_shovel
   trident:
-    Name: Trident
+    Name: 三叉戟
     Slots:
     - HAND
     - OFF_HAND
     Items:
     - trident
   bow:
-    Name: Bow
+    Name: 弓
     Slots:
     - HAND
     - OFF_HAND
     Items:
     - bow
   crossbow:
-    Name: Crossbow
+    Name: 弩
     Slots:
     - HAND
     - OFF_HAND
     Items:
     - crossbow
   fishing_rod:
-    Name: Fishing Rod
+    Name: 釣竿
     Slots:
     - HAND
     - OFF_HAND
     Items:
     - fishing_rod
   shield:
-    Name: Shield
+    Name: 盾牌
     Slots:
     - OFF_HAND
     Items:
     - shield
   breakable:
-    Name: Brekable
+    Name: 可損耗物品
     Slots:
     - HAND
     - OFF_HAND
@@ -244,7 +244,7 @@ Categories:
     - copper_axe
     - netherite_hoe
   armor:
-    Name: Armor
+    Name: 盔甲
     Slots:
     - HEAD
     - CHEST
@@ -281,7 +281,7 @@ Categories:
     - leather_leggings
     - leather_helmet
   tool:
-    Name: Tool
+    Name: 工具
     Slots:
     - HAND
     Items:
@@ -315,7 +315,7 @@ Categories:
     - netherite_hoe
     - stone_axe
   swords_axes:
-    Name: Weapon
+    Name: 武器
     Slots:
     - HAND
     Items:
@@ -334,7 +334,7 @@ Categories:
     - netherite_sword
     - stone_axe
   bow_crossbow:
-    Name: Bow / Crossbow
+    Name: 弓 / 弩
     Slots:
     - HAND
     - OFF_HAND
@@ -342,7 +342,7 @@ Categories:
     - crossbow
     - bow
   chestplate_elytra:
-    Name: Chestplate / Elytra
+    Name: 胸甲 / 鞘翅
     Slots:
     - CHEST
     Items:
@@ -355,7 +355,7 @@ Categories:
     - chainmail_chestplate
     - golden_chestplate
   weapon:
-    Name: Weapon
+    Name: 武器
     Slots:
     - HAND
     - OFF_HAND
@@ -379,7 +379,7 @@ Categories:
     - netherite_sword
     - stone_axe
   mining_tools:
-    Name: Mining Tool
+    Name: 採掘工具
     Slots:
     - HAND
     Items:
@@ -405,7 +405,7 @@ Categories:
     - stone_axe
     - golden_shovel
   tools_weapons:
-    Name: Tools & Weapons
+    Name: 工具與武器
     Slots:
     - HAND
     - OFF_HAND
