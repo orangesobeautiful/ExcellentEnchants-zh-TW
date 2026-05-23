@@ -1,0 +1,33 @@
+Command:
+  Argument:
+    Name:
+      Level: 等級
+      Slot: 欄位
+  List:
+    Desc: 列出自訂附魔。
+    DoneOthers: <gray>已為 <soft_yellow>%player_name%</soft_yellow> 開啟附魔選單。</gray>
+  Enchant:
+    Desc: 對指定欄位中的物品套用附魔。
+    Done:
+      Self: <gray>已將 <soft_yellow>%item%</soft_yellow> 附上 <soft_yellow>%enchant% %level%</soft_yellow>！</gray>
+      Others: <gray>已將 <soft_yellow>%player_display_name%</soft_yellow> 的 <soft_yellow>%item%</soft_yellow> 附上 <soft_yellow>%enchant% %level%</soft_yellow>！</gray>
+    Error:
+      NoItem: <soft_red>沒有可附魔的物品！</soft_red>
+  Disenchant:
+    Desc: 移除指定欄位中物品的附魔。
+    Done:
+      Self: <gray>已從 <soft_yellow>%item%</soft_yellow> 移除 <soft_yellow>%enchant%</soft_yellow>！</gray>
+      Others: <gray>已從 <soft_yellow>%player_display_name%</soft_yellow> 的 <soft_yellow>%item%</soft_yellow> 移除 <soft_yellow>%enchant%</soft_yellow>！</gray>
+  Book:
+    Desc: 給予含有指定附魔的附魔書。
+    Done: <gray>你已將 <soft_yellow>%enchant% %level%</soft_yellow> 附魔書給予 <soft_yellow>%player_display_name%</soft_yellow>。</gray>
+  RandomBook:
+    Desc: 給予含有隨機附魔的附魔書。
+  GiveFuel:
+    Desc: 給予附魔燃料物品。
+  Syntax:
+    InvalidSlot: <gray><soft_red>%input%</soft_red> 不是有效的欄位！</gray>
+Charges:
+  Fuel:
+    Gave: <gray>你已將 <soft_yellow>x%amount% %name%</soft_yellow> 燃料給予 <soft_yellow>%player_name%</soft_yellow>。</gray>
+    BadEnchantment: <gray>附魔 <soft_red>%name%</soft_red> 無法充能。</gray>
