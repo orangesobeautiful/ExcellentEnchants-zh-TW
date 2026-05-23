@@ -1,28 +1,28 @@
 Charges:
-  # Enables the Charges feature: https://nightexpressdev.com/excellentenchants/features/charges
+  # 啟用充能功能：https://nightexpressdev.com/excellentenchants/features/charges
   Enabled: false
   Fuel:
-    # Controls if item meta (such as display name, lore, model data, etc.) should be ignored when checks if item is valid fuel.
-    # [Default is false]
+    # 檢查物品是否為有效燃料時，是否忽略物品中繼資料（例如顯示名稱、描述、模型資料等）。
+    # [預設為 false]
     Ignore_Meta: false
-    # Default item used to fuel enchantments on anvils.
-    # Enchantments can have their own custom fuel items.
+    # 在鐵砧上為附魔充能時使用的預設物品。
+    # 附魔可以擁有自己的自訂燃料物品。
     # https://nightexpressdev.com/nightcore/configuration/item-formation/
     Item:
       Material: minecraft:lapis_lazuli
       Lore: []
 Modules:
-  # When 'true', adds the enchantment description to item lore under enchantment names.
+  # 設為 'true' 時，會在物品描述中、附魔名稱下方加入附魔描述。
   EnchantTooltip: true
 EnchantTooltip:
-  # Sets whether or not only enchanted books will have enchantment descriptions.
+  # 設定是否只有附魔書會顯示附魔描述。
   Books_Only: false
   Format:
-    # Sets description format for enchantments without charges.
+    # 設定沒有充能時的附魔描述格式。
     Default: <gray>• %description%</gray>
-    # Sets description format for enchantments with charges enabled.
+    # 設定啟用充能時的附魔描述格式。
     WithCharges: <gray>• %description% %charges%</gray>
-    # Sets charges format based on percent of max. charges amount.
+    # 根據最大充能數量的百分比設定充能格式。
     Charges-By-Percent:
       zero:
         Threshold: 0
@@ -37,25 +37,25 @@ EnchantTooltip:
         Threshold: 75
         Format: <soft_green>(%amount%⚡)</soft_green>
 Arrow_Effects:
-  # Sets tick interval for arrow & trident particle effect trails added by enchantments.
-  # [Increase for performance; Decrease for better visuals]
-  # [20 ticks = 1 second]
-  # [Default is 1]
+  # 設定附魔新增的箭矢與三叉戟粒子軌跡 tick 間隔。
+  # [提高數值可改善效能；降低數值可獲得更好的視覺效果]
+  # [20 tick = 1 秒]
+  # [預設為 1]
   Tick_Interval: 1
 Passive_Enchants:
-  # Tick interval for passive enchantments (in seconds).
-  # Passive enchants depends on entity's 'ticksLived' value, changing this value may result in passive enchants not triggered correctly.
-  # [Default is 1]
+  # 被動附魔的 tick 間隔（秒）。
+  # 被動附魔依賴實體的 'ticksLived' 值；變更此值可能導致被動附魔無法正確觸發。
+  # [預設為 1]
   Interval: 1
-  # Controls whether mobs are affected by effects of passive enchantments.
-  # [Disable for performance; Enable for better experience]
-  # [Default is true]
+  # 控制生物是否會受到被動附魔效果影響。
+  # [停用可改善效能；啟用可獲得更完整的體驗]
+  # [預設為 true]
   AllowForMobs: true
 Disabled:
-  # Put here CUSTOM enchantment names that you want to disable in specific worlds.
-  # To disable all enchantments for a world, use '*' instead of enchantment names.
-  # Enchantment names are equal to their config file names in the '/enchants/' directory.
-  # [*] This setting only disables enchantment effects, not the enchantment distribution there!
+  # 在這裡填入要於特定世界停用的自訂附魔名稱。
+  # 若要停用某個世界中的所有附魔，請使用 '*' 取代附魔名稱。
+  # 附魔名稱等同於 '/enchants/' 目錄中的設定檔檔名。
+  # [*] 這項設定只會停用附魔效果，不會停用該世界中的附魔分布！
   ByWorld:
     your_world_name:
     - enchantment_name
@@ -64,6 +64,6 @@ Disabled:
     - another_enchantment
     - ice_aspect
 Anvil:
-  # Prevents item from being enchanted using anvil if it already contains specific amount of custom enchantments.
-  # [Default is 5]
+  # 若物品已包含指定數量的自訂附魔，防止它再透過鐵砧附魔。
+  # [預設為 5]
   Enchant_Limit: 5

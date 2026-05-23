@@ -1,13 +1,13 @@
 Plugin:
-  # Localized plugin name. It's used in messages and with internal placeholders.
+  # 本地化的外掛名稱。會用於訊息與內部 placeholder。
   Name: Enchants
-  # Plugin prefix. Used in messages.
+  # 外掛前綴。會用於訊息。
   Prefix: <lyellow><b>Enchants</b></lyellow><dgray> » </dgray><gray>
-  # Command names that will be registered as main plugin commands.
-  # Do not leave this empty. Split multiple names with a comma.
+  # 要註冊為主要外掛指令的指令名稱。
+  # 請勿留空。多個名稱請以逗號分隔。
   Command_Aliases: eenchants,excellentenchants
-  # Sets the plugin language.
-  # Basically it tells the plugin to use certain messages config from the '/lang/' sub-folder.
-  # If specified language is not available, default one (English) will be used instead.
-  # [Default is System Locale]
+  # 設定外掛語言。
+  # 基本上這會告訴外掛要使用 '/lang/' 子資料夾中的哪個訊息設定檔。
+  # 如果指定語言不存在，會改用預設語言（英文）。
+  # [預設為系統語系]
   Language: tw
