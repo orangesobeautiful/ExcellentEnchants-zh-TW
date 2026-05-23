@@ -3,11 +3,11 @@ Definition:
   # https://docs.advntr.dev/minimessage/format.html#standard-tags
   # [*] Only one color and decorations are allowed.
   # [*] Reboot required when changed.
-  DisplayName: <c:#279CF5>Lightweight</c>
+  DisplayName: <c:#279CF5>輕盈</c>
   # Enchantment description.
   # [*] Reboot required when changed.
   Description:
-  - <gray>You can safely jump on turtle eggs, farmlands and big dripleaf.</gray>
+  - <gray>可以安全跳上海龜蛋、耕地和大懸葉草。</gray>
   # Weight affects the chance of getting an enchantment from enchanting or loots.
   # Value between 1 and 1024 (inclusive).
   # [*] Reboot required when changed.
