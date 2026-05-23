@@ -3,11 +3,11 @@ Definition:
   # https://docs.advntr.dev/minimessage/format.html#standard-tags
   # [*] Only one color and decorations are allowed.
   # [*] Reboot required when changed.
-  DisplayName: <c:#279CF5>Dragonfire Arrows</c>
+  DisplayName: <c:#279CF5>龍焰箭矢</c>
   # Enchantment description.
   # [*] Reboot required when changed.
   Description:
-  - <gray>%enchantment_trigger_chance%% chance for arrow to have Dragonfire Effect (R=%radius%, %duration%s).</gray>
+  - <gray>有 %enchantment_trigger_chance%% 機率使箭矢產生龍焰效果（半徑=%radius%，%duration% 秒）。</gray>
   # Weight affects the chance of getting an enchantment from enchanting or loots.
   # Value between 1 and 1024 (inclusive).
   # [*] Reboot required when changed.
