@@ -1,98 +1,98 @@
 Definition:
-  # Enchantment display name.
+  # 附魔顯示名稱。
   # https://docs.advntr.dev/minimessage/format.html#standard-tags
-  # [*] Only one color and decorations are allowed.
-  # [*] Reboot required when changed.
+  # [*] 只允許一種顏色與文字裝飾。
+  # [*] 變更後需要重新啟動伺服器。
   DisplayName: <c:#279CF5>凋零</c>
-  # Enchantment description.
-  # [*] Reboot required when changed.
+  # 附魔描述。
+  # [*] 變更後需要重新啟動伺服器。
   Description:
   - <gray>擊中時有 %enchantment_trigger_chance%% 機率施加 %enchantment_potion_type% %enchantment_potion_level%（%enchantment_potion_duration% 秒）。</gray>
-  # Weight affects the chance of getting an enchantment from enchanting or loots.
-  # Value between 1 and 1024 (inclusive).
-  # [*] Reboot required when changed.
+  # 權重會影響透過附魔或戰利品取得此附魔的機率。
+  # 數值範圍為 1 到 1024（含）。
+  # [*] 變更後需要重新啟動伺服器。
   Weight: 5
-  # The maximum level of this enchantment.
-  # Value between 1 and 255 (inclusive).
-  # [*] Reboot required when changed.
+  # 此附魔的最高等級。
+  # 數值範圍為 1 到 255（含）。
+  # [*] 變更後需要重新啟動伺服器。
   MaxLevel: 2
-  # The minimum possible cost of this enchantment in levels.
-  # Explanation: https://minecraft.wiki/w/Enchanting_mechanics#How_enchantments_are_chosen
-  # Vanilla costs: https://minecraft.wiki/w/Enchanting/Levels
-  # [*] Reboot required when changed.
+  # 此附魔可能出現的最低等級花費。
+  # 說明：https://minecraft.wiki/w/Enchanting_mechanics#How_enchantments_are_chosen
+  # 原版花費：https://minecraft.wiki/w/Enchanting/Levels
+  # [*] 變更後需要重新啟動伺服器。
   MinCost:
-    # The cost for a level I enchantment.
+    # I 級附魔的花費。
     Base: 4
-    # The amount of levels added to the Base for each level above level I
+    # 每高於 I 級一級時，加入 Base 的等級數。
     Per_Level: 32
-  # The maximum possible cost of this enchantment in levels.
-  # Explanation: https://minecraft.wiki/w/Enchanting_mechanics#How_enchantments_are_chosen
-  # Vanilla costs: https://minecraft.wiki/w/Enchanting/Levels
-  # [*] Reboot required when changed.
+  # 此附魔可能出現的最高等級花費。
+  # 說明：https://minecraft.wiki/w/Enchanting_mechanics#How_enchantments_are_chosen
+  # 原版花費：https://minecraft.wiki/w/Enchanting/Levels
+  # [*] 變更後需要重新啟動伺服器。
   MaxCost:
-    # The cost for a level I enchantment.
+    # I 級附魔的花費。
     Base: 9
-    # The amount of levels added to the Base for each level above level I
+    # 每高於 I 級一級時，加入 Base 的等級數。
     Per_Level: 32
-  # The base cost when applying this enchantment to another item using an anvil. Halved when adding using a book, multiplied by the level of the enchantment.
-  # [*] Reboot required when changed.
+  # 使用鐵砧將此附魔套用到其他物品時的基礎花費。使用附魔書加入時減半，並依附魔等級倍增。
+  # [*] 變更後需要重新啟動伺服器。
   AnvilCost: 5
-  # Items on which this enchantment can be applied using an anvil or using the /enchant command.
+  # 可透過鐵砧或 /enchant 指令套用此附魔的物品。
   # https://nightexpressdev.com/excellentenchants/features/item-sets
-  # [*] Reboot required when changed.
+  # [*] 變更後需要重新啟動伺服器。
   SupportedItems: swords_axes
-  # Items for which this enchantment appears in an enchanting table.
+  # 此附魔會在附魔台中出現於哪些物品。
   # https://nightexpressdev.com/excellentenchants/features/item-sets
-  # [*] Reboot required when changed.
+  # [*] 變更後需要重新啟動伺服器。
   PrimaryItems: sword
-  # Enchantments that are incompatible with this enchantment.
-  # [*] Vanilla enchantments must be specified as: 'minecraft:enchant_name'.
-  # [*] Excellent enchantments must be specified as: 'excellentenchants:enchant_name.
-  #     If custom namespace is disabled, use the vanilla (minecraft) one.
-  # [*] Reboot required when changed.
+  # 與此附魔不相容的附魔。
+  # [*] 原版附魔必須指定為：'minecraft:enchant_name'。
+  # [*] Excellent Enchantments 附魔必須指定為：'excellentenchants:enchant_name'。
+  #     如果停用自訂命名空間，請使用原版（minecraft）的命名空間。
+  # [*] 變更後需要重新啟動伺服器。
   Exclusives: []
 Distribution:
-  # Sets whether this enchantment is a treasure enchantment.
-  # Treasure enchantments are those that can't be obtained using an enchantment table, and won't be generated on randomly enchanted equipment sold by villagers or worn by mobs.
-  # Treasure enchantments can only be received via looting, trading, or fishing.
-  # If a treasure enchantment is tradable, it will have double the price (before capping to 64 emeralds) compared to a non-treasure enchantment of the same level.
-  # [*] Reboot required when changed.
+  # 設定此附魔是否為寶藏附魔。
+  # 寶藏附魔無法透過附魔台取得，也不會出現在村民販售或生物穿戴的隨機附魔裝備上。
+  # 寶藏附魔只能透過戰利品、交易或釣魚取得。
+  # 若寶藏附魔可交易，同等級下其價格會是非寶藏附魔的兩倍（封頂為 64 綠寶石前）。
+  # [*] 變更後需要重新啟動伺服器。
   Treasure: false
-  # Controls if this enchantment can be sold by villagers.
+  # 控制村民是否可以販售此附魔。
   # https://minecraft.wiki/w/Trading#Librarian
-  # [*] Reboot required when changed.
+  # [*] 變更後需要重新啟動伺服器。
   Tradeable: true
-  # Sets in which village biomes this enchantment can be found in villager trades.
-  # Allowed values: [DESERT_COMMON, DESERT_SPECIAL, PLAINS_COMMON, PLAINS_SPECIAL, SAVANNA_COMMON, SAVANNA_SPECIAL, JUNGLE_COMMON, JUNGLE_SPECIAL, SNOW_COMMON, SNOW_SPECIAL, SWAMP_COMMON, SWAMP_SPECIAL, TAIGA_COMMON, TAIGA_SPECIAL]
+  # 設定此附魔可出現於哪些村莊生態域的村民交易。
+  # 允許的值：[DESERT_COMMON, DESERT_SPECIAL, PLAINS_COMMON, PLAINS_SPECIAL, SAVANNA_COMMON, SAVANNA_SPECIAL, JUNGLE_COMMON, JUNGLE_SPECIAL, SNOW_COMMON, SNOW_SPECIAL, SWAMP_COMMON, SWAMP_SPECIAL, TAIGA_COMMON, TAIGA_SPECIAL]
   # https://minecraft.wiki/w/Villager_Trade_Rebalance#Trading
-  # [*] Reboot required when changed.
-  # [*] Has no effect if 'Tradeable' is set on 'false' and Villager Trade Rebalance is disabled.
+  # [*] 變更後需要重新啟動伺服器。
+  # [*] 若 'Tradeable' 設為 'false' 且 Villager Trade Rebalance 停用，則無效。
   TradeTypes:
   - SNOW_COMMON
-  # Controls if this enchantment can be found on spawned mobs' equipment.
+  # 控制生成生物的裝備上是否會出現此附魔。
   # https://minecraft.wiki/w/Armor#Armor_equipped_on_mobs
-  # [*] Reboot required when changed.
-  # [*] Has no effect if 'Treasure' is set on 'true'.
+  # [*] 變更後需要重新啟動伺服器。
+  # [*] 若 'Treasure' 設為 'true' 則無效。
   On_Mob_Spawn_Equipment: true
-  # Controls if this enchantment can be found on equipment sold by villagers.
+  # 控制村民販售的裝備上是否會出現此附魔。
   # https://minecraft.wiki/w/Trading#Trade_offers
-  # [*] Reboot required when changed.
-  # [*] Has no effect if 'Treasure' is set on 'true' or Villager Trade Rebalance is ENABLED.
+  # [*] 變更後需要重新啟動伺服器。
+  # [*] 若 'Treasure' 設為 'true' 或 Villager Trade Rebalance 已啟用，則無效。
   On_Traded_Equipment: true
-  # Controls if this enchantment can be found on naturally generated equipment from loot tables.
+  # 控制由戰利品表自然產生的裝備上是否會出現此附魔。
   # https://minecraft.wiki/w/Loot_table
-  # [*] Reboot required when changed.
+  # [*] 變更後需要重新啟動伺服器。
   On_Random_Loot: true
-  # Controls if this enchantment can be found in an enchanting table or use to enchant items generated by loot tables.
+  # 控制此附魔是否可出現在附魔台，或用於附魔由戰利品表產生的物品。
   # https://minecraft.wiki/w/Enchanting#Enchanting_table
-  # [*] Reboot required when changed.
-  # [*] Has no effect if 'Treasure' is set on 'true'.
+  # [*] 變更後需要重新啟動伺服器。
+  # [*] 若 'Treasure' 設為 'true' 則無效。
   Discoverable: true
 Settings:
-  # Sets whether or not this enchantment will be hidden from Enchants GUI.
+  # 設定此附魔是否要從 Enchants GUI 中隱藏。
   Hide_From_List: false
   VisualEffects:
-    # Enables enchantment visual effects (mostly particles).
+    # 啟用附魔視覺效果（主要是粒子）。
     Enabled: true
 Probability:
   Trigger_Chance:
@@ -101,13 +101,13 @@ Probability:
     Capacity: 100.0
     Action: ADD
 PotionEffect:
-  # Effect duration (in seconds).
+  # 效果持續時間（秒）。
   Duration:
     Base: 4.0
     Per_Level: 2.0
     Capacity: 10.0
     Action: ADD
-  # Effect amplifier.
+  # 效果強度。
   Amplifier:
     Base: 0.0
     Per_Level: 1.0
